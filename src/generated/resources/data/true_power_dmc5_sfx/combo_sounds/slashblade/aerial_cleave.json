@@ -1,0 +1,9 @@
+{
+  "combo_id": "slashblade:aerial_cleave",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:diving_slash_bst",
+      "tick": -1
+    }
+  ]
+}

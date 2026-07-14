@@ -1,0 +1,21 @@
+{
+  "combo_id": "slashblade:combo_c",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:upper_slash_01_bst",
+      "tick": 2
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_s_02",
+      "tick": 5
+    },
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_start_mvmt",
+      "tick": 24
+    },
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_start_01",
+      "tick": 32
+    }
+  ]
+}

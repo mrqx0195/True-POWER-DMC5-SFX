@@ -1,0 +1,25 @@
+{
+  "combo_id": "slashblade:upperslash",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:upper_slash_01_bst",
+      "tick": 4
+    },
+    {
+      "sound": "true_power_dmc5_sfx:swing_growndhit_02",
+      "tick": 6
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_metal_imp_shave_gnd_s",
+      "tick": 8
+    },
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_start_mvmt",
+      "tick": 25
+    },
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_start_01",
+      "tick": 26
+    }
+  ]
+}

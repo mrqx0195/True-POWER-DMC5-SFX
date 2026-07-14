@@ -1,0 +1,25 @@
+{
+  "combo_id": "truepower:void_slash",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:speace_slash_bst",
+      "tick": 6
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_sheath_03_bst",
+      "tick": 17
+    },
+    {
+      "sound": "true_power_dmc5_sfx:speace_slash_reverse_bst",
+      "tick": 33
+    },
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_start_mvmt",
+      "tick": 40
+    },
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_start_01",
+      "tick": 44
+    }
+  ]
+}

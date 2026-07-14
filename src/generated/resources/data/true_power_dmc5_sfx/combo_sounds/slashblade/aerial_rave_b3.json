@@ -1,0 +1,9 @@
+{
+  "combo_id": "slashblade:aerial_rave_b3",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:hishozan_san_bst",
+      "tick": 3
+    }
+  ]
+}

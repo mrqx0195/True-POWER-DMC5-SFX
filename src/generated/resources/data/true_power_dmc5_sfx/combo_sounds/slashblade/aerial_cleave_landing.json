@@ -1,0 +1,13 @@
+{
+  "combo_id": "slashblade:aerial_cleave_landing",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:yamato_metal_imp_shave_gnd_m",
+      "tick": 0
+    },
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_start_01",
+      "tick": 18
+    }
+  ]
+}

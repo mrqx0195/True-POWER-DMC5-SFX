@@ -1,0 +1,9 @@
+{
+  "combo_id": "slashblade:combo_a4_ex_end2",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_fin_01",
+      "tick": 0
+    }
+  ]
+}

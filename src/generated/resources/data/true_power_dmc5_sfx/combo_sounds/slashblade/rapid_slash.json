@@ -1,0 +1,17 @@
+{
+  "combo_id": "slashblade:rapid_slash",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:shippu_iai_bst",
+      "tick": 1
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_add_02",
+      "tick": 4
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_sine_wave",
+      "tick": 10
+    }
+  ]
+}

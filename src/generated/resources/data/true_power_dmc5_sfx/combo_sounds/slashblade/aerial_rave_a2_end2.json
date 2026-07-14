@@ -1,0 +1,9 @@
+{
+  "combo_id": "slashblade:aerial_rave_a2_end2",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_fin_01",
+      "tick": 0
+    }
+  ]
+}

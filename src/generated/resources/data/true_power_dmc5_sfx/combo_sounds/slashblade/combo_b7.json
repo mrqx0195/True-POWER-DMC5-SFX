@@ -1,0 +1,33 @@
+{
+  "combo_id": "slashblade:combo_b7",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_01",
+      "tick": 0
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_add_02",
+      "tick": 2
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_03",
+      "tick": 4
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_add_02",
+      "tick": 5
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_03",
+      "tick": 7
+    },
+    {
+      "sound": "true_power_dmc5_sfx:renzan_san_end_bst",
+      "tick": 12
+    },
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_start_mvmt",
+      "tick": 29
+    }
+  ]
+}

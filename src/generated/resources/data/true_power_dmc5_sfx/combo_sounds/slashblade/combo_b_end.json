@@ -1,0 +1,9 @@
+{
+  "combo_id": "slashblade:combo_b_end",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:renzan_san_end_bst",
+      "tick": 9
+    }
+  ]
+}

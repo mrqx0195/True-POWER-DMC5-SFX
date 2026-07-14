@@ -1,0 +1,17 @@
+{
+  "combo_id": "slashblade:rising_star",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_02",
+      "tick": 0
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_add_02",
+      "tick": 6
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_03",
+      "tick": 10
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "combo_id": "slashblade:combo_a2",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_sheath_03_bst",
+      "tick": -1
+    }
+  ]
+}

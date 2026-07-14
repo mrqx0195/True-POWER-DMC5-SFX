@@ -1,0 +1,21 @@
+{
+  "package": "net.mrqx.slashblade.sfx.dmc5.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "required": true,
+  "minVersion": "0.8",
+  "refmap": "true_power_dmc5_sfx.refmap.json",
+  "mixins": [
+    "AccessorComboStateBuilder",
+    "MixinAttackManager",
+    "MixinComboStateRegistry",
+    "MixinEntityJudgementCut",
+    "MixinJudgementCut",
+    "MixinMixinJudgementCut",
+    "MixinTruePowerAttackManager"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

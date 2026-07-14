@@ -1,0 +1,9 @@
+{
+  "combo_id": "slashblade:rapid_slash_end",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_start_mvmt",
+      "tick": 18
+    }
+  ]
+}

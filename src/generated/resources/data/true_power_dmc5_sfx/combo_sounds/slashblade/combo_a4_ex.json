@@ -1,0 +1,21 @@
+{
+  "combo_id": "slashblade:combo_a4_ex",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_s_02",
+      "tick": 6
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_03",
+      "tick": 13
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_wsh_5th_wsh_add",
+      "tick": 14
+    },
+    {
+      "sound": "true_power_dmc5_sfx:yamato_sine_wave",
+      "tick": 24
+    }
+  ]
+}

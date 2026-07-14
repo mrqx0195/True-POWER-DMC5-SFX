@@ -1,0 +1,17 @@
+{
+  "combo_id": "slashblade:combo_a4_ex_end",
+  "sounds": [
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_start_mvmt",
+      "tick": 0
+    },
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_start_mvmt",
+      "tick": 11
+    },
+    {
+      "sound": "true_power_dmc5_sfx:into_sheath_start_01",
+      "tick": 12
+    }
+  ]
+}
