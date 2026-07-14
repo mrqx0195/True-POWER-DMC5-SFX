@@ -9,11 +9,12 @@ import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
 import net.minecraft.data.PackOutput;
 import net.minecraft.sounds.SoundEvent;
-import net.neoforged.neoforge.registries.DeferredHolder;
+import net.minecraftforge.registries.RegistryObject;
 
 import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 import java.util.concurrent.CompletableFuture;
 
 public abstract class AbstractComboSoundProvider implements DataProvider {
@@ -57,23 +58,23 @@ public abstract class AbstractComboSoundProvider implements DataProvider {
     
     protected abstract List<ComboSoundEntry> buildEntries();
     
-    protected static ComboSoundEntry entry(DeferredHolder<ComboState, ComboState> combo, ComboSoundEntry.TickSound... sounds) {
-        return new ComboSoundEntry(combo.getId(), List.of(sounds));
+    protected static ComboSoundEntry entry(RegistryObject<ComboState> combo, ComboSoundEntry.TickSound... sounds) {
+        return new ComboSoundEntry(Objects.requireNonNull(combo.getId()), List.of(sounds));
     }
     
-    protected static ComboSoundEntry.TickSound frame(int frame, DeferredHolder<SoundEvent, SoundEvent> sound, float volume, float pitch) {
-        return new ComboSoundEntry.TickSound((int) TimeValueHelper.getTicksFromFrames(frame), sound.getId(), volume, pitch);
+    protected static ComboSoundEntry.TickSound frame(int frame, RegistryObject<SoundEvent> sound, float volume, float pitch) {
+        return new ComboSoundEntry.TickSound((int) TimeValueHelper.getTicksFromFrames(frame), Objects.requireNonNull(sound.getId()), volume, pitch);
     }
     
-    protected static ComboSoundEntry.TickSound tick(int tick, DeferredHolder<SoundEvent, SoundEvent> sound, float volume, float pitch) {
-        return new ComboSoundEntry.TickSound(tick, sound.getId(), volume, pitch);
+    protected static ComboSoundEntry.TickSound tick(int tick, RegistryObject<SoundEvent> sound, float volume, float pitch) {
+        return new ComboSoundEntry.TickSound(tick, Objects.requireNonNull(sound.getId()), volume, pitch);
     }
     
-    protected static ComboSoundEntry.TickSound frame(int frame, DeferredHolder<SoundEvent, SoundEvent> sound) {
-        return new ComboSoundEntry.TickSound((int) TimeValueHelper.getTicksFromFrames(frame), sound.getId());
+    protected static ComboSoundEntry.TickSound frame(int frame, RegistryObject<SoundEvent> sound) {
+        return new ComboSoundEntry.TickSound((int) TimeValueHelper.getTicksFromFrames(frame), Objects.requireNonNull(sound.getId()));
     }
     
-    protected static ComboSoundEntry.TickSound tick(int tick, DeferredHolder<SoundEvent, SoundEvent> sound) {
-        return new ComboSoundEntry.TickSound(tick, sound.getId());
+    protected static ComboSoundEntry.TickSound tick(int tick, RegistryObject<SoundEvent> sound) {
+        return new ComboSoundEntry.TickSound(tick, Objects.requireNonNull(sound.getId()));
     }
 }

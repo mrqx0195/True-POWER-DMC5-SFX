@@ -27,7 +27,7 @@ public abstract class MixinEntityJudgementCut extends Projectile implements IJud
         super(p_37248_, p_37249_);
     }
     
-    @Shadow
+    @Shadow(remap = false)
     public abstract boolean getIsCritical();
     
     @Override

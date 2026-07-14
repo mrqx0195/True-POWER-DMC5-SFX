@@ -12,16 +12,16 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.common.Mod;
 import net.mrqx.slashblade.sfx.dmc5.TruePowerDmc5Sfx;
 import net.mrqx.slashblade.sfx.dmc5.registy.Dmc5Sounds;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.Map;
 import java.util.Objects;
 
-@EventBusSubscriber
+@Mod.EventBusSubscriber
 public final class TickHandler {
     public static final String CHARGED_SOUND_FLAG_KEY = TruePowerDmc5Sfx.MODID + ".charged_sound_flag";
     
@@ -31,7 +31,7 @@ public final class TickHandler {
             CompoundTag persistentData = livingEntity.getPersistentData();
             ItemStack blade = event.getBlade();
             ISlashBladeState state = event.getSlashBladeState();
-            int elapsed = blade.getUseDuration(livingEntity) - livingEntity.getUseItemRemainingTicks();
+            int elapsed = blade.getUseDuration() - livingEntity.getUseItemRemainingTicks();
             SlashArts.ArtsType chargeAction = doFakeChargeAction(state, livingEntity, elapsed);
             if (chargeAction == SlashArts.ArtsType.Success) {
                 if (!persistentData.getBoolean(CHARGED_SOUND_FLAG_KEY)) {
@@ -60,12 +60,12 @@ public final class TickHandler {
         
         Map.Entry<Integer, ResourceLocation> currentloc = state.resolvCurrentComboStateTicks(user);
         
-        ComboState current = ComboStateRegistry.REGISTRY.get(currentloc.getValue());
+        ComboState current = ComboStateRegistry.REGISTRY.get().getValue(currentloc.getValue());
         if (current == null) {
             return SlashArts.ArtsType.Fail;
         }
         
-        if (!ComboStateRegistry.NONE.getId().equals(currentloc.getValue())
+        if (!Objects.equals(ComboStateRegistry.NONE.getId(), currentloc.getValue())
             && Objects.equals(current.getNext(user), currentloc.getValue())) {
             return SlashArts.ArtsType.Fail;
         }

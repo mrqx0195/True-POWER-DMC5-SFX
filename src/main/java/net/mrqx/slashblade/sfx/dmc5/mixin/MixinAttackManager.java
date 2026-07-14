@@ -2,8 +2,8 @@ package net.mrqx.slashblade.sfx.dmc5.mixin;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import mods.flammpfeil.slashblade.capability.slashblade.BladeStateAccess;
 import mods.flammpfeil.slashblade.entity.EntitySlashEffect;
+import mods.flammpfeil.slashblade.item.ItemSlashBlade;
 import mods.flammpfeil.slashblade.util.AttackManager;
 import mods.flammpfeil.slashblade.util.KnockBacks;
 import net.minecraft.sounds.SoundEvent;
@@ -30,13 +30,13 @@ public abstract class MixinAttackManager {
         // Do nothing
     }
     
-    @Inject(method = "doSlash(Lnet/minecraft/world/entity/LivingEntity;FILnet/minecraft/world/phys/Vec3;ZZDLmods/flammpfeil/slashblade/util/KnockBacks;)Lmods/flammpfeil/slashblade/entity/EntitySlashEffect;", at = @At("RETURN"))
+    @Inject(method = "doSlash(Lnet/minecraft/world/entity/LivingEntity;FILnet/minecraft/world/phys/Vec3;ZZDLmods/flammpfeil/slashblade/util/KnockBacks;)Lmods/flammpfeil/slashblade/entity/EntitySlashEffect;", at = @At("RETURN"), remap = false)
     private static void injectDoSlash(LivingEntity playerIn, float roll, int colorCode, Vec3 centerOffset, boolean mute, boolean critical, double comboRatio, KnockBacks knockback, CallbackInfoReturnable<EntitySlashEffect> cir) {
         EntitySlashEffect slashEffect = cir.getReturnValue();
         if (slashEffect == null) {
             return;
         }
-        BladeStateAccess.of(playerIn.getMainHandItem()).ifPresent(state -> {
+        playerIn.getMainHandItem().getCapability(ItemSlashBlade.BLADESTATE).ifPresent(state -> {
             if (!ComboSoundManager.INSTANCE.getSounds(state.getComboSeq()).isEmpty()) {
                 slashEffect.setSilent(true);
             }

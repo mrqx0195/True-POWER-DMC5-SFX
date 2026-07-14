@@ -1,6 +1,6 @@
 {
   "package": "net.mrqx.slashblade.sfx.dmc5.mixin",
-  "compatibilityLevel": "JAVA_21",
+  "compatibilityLevel": "JAVA_17",
   "required": true,
   "minVersion": "0.8",
   "refmap": "true_power_dmc5_sfx.refmap.json",

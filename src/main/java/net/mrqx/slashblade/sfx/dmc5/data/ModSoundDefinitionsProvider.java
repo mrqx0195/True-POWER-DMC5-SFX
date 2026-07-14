@@ -1,17 +1,18 @@
 package net.mrqx.slashblade.sfx.dmc5.data;
 
 import net.minecraft.data.PackOutput;
+import net.minecraftforge.common.data.ExistingFileHelper;
+import net.minecraftforge.common.data.SoundDefinition;
+import net.minecraftforge.common.data.SoundDefinitionsProvider;
 import net.mrqx.slashblade.sfx.dmc5.TruePowerDmc5Sfx;
 import net.mrqx.slashblade.sfx.dmc5.registy.Dmc5Sounds;
-import net.neoforged.neoforge.common.data.ExistingFileHelper;
-import net.neoforged.neoforge.common.data.SoundDefinition;
-import net.neoforged.neoforge.common.data.SoundDefinitionsProvider;
 
 public class ModSoundDefinitionsProvider extends SoundDefinitionsProvider {
     public ModSoundDefinitionsProvider(PackOutput output, ExistingFileHelper helper) {
         super(output, TruePowerDmc5Sfx.MODID, helper);
     }
     
+    @SuppressWarnings("DataFlowIssue")
     @Override
     public void registerSounds() {
         this.add(Dmc5Sounds.BATTOU_02_BST.getKey().location(), definition()
