@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(targets = "net.mrqx.truepower.util.TruePowerAttackManager$1")
-public class MixinTruePowerAttackManager {
+public abstract class MixinTruePowerAttackManager {
     @Inject(method = "getSlashSound()Lnet/minecraft/sounds/SoundEvent;", at = @At("RETURN"), cancellable = true, remap = false)
     private void injectGetSlashSound(CallbackInfoReturnable<SoundEvent> cir) {
         cir.setReturnValue(SoundEvents.EMPTY);
