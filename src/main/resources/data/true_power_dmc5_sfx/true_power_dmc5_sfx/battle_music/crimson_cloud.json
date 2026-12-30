@@ -1,0 +1,1821 @@
+{
+  "name": "Crimson Cloud",
+  "sample_rate": 48000,
+  "slew_up": 2.5,
+  "slew_down": 2.0,
+  "branches": {
+    "low": "707843551",
+    "high": "292765665",
+    "on": "649489157",
+    "outro": "880244120",
+    "bridge": "818808162",
+    "lead": "756005786",
+    "riser": "941011465",
+    "jump": "464621656"
+  },
+  "rules": {
+    "up": {
+      "sync": "Next bar",
+      "fade": 48000,
+      "shape": "Linear",
+      "attack": 0
+    },
+    "down": {
+      "sync": "Next user marker",
+      "fade": 0,
+      "shape": "Linear",
+      "attack": 0
+    },
+    "end": {
+      "sync": "Next bar",
+      "fade": 144000,
+      "shape": "Exponential 3",
+      "attack": 0
+    },
+    "intro": {
+      "sync": "Immediate",
+      "fade": 96000,
+      "shape": "Linear",
+      "attack": 0
+    },
+    "direct": {
+      "sync": "Immediate",
+      "fade": 24000,
+      "shape": "Linear",
+      "attack": 0
+    },
+    "recover": {
+      "sync": "Next bar",
+      "fade": 96000,
+      "shape": "Linear",
+      "attack": 0
+    },
+    "rin": {
+      "sync": "Immediate",
+      "fade": 0,
+      "shape": "Linear",
+      "attack": 96000
+    },
+    "rout": {
+      "sync": "Next bar",
+      "fade": 144000,
+      "shape": "Exponential 1",
+      "attack": 0
+    },
+    "outro_low": {
+      "sync": "Immediate",
+      "fade": 96000,
+      "shape": "Linear",
+      "attack": 0
+    },
+    "outro_high": {
+      "sync": "Immediate",
+      "fade": 96000,
+      "shape": "Linear",
+      "attack": 0
+    }
+  },
+  "curves": {
+    "fall": [
+      {
+        "rank": "NONE",
+        "progress": 0.0,
+        "y": 0.0,
+        "shape": "Constant"
+      },
+      {
+        "rank": "A",
+        "progress": 0.0,
+        "y": 0.0,
+        "shape": "Linear"
+      },
+      {
+        "rank": "A",
+        "progress": 0.4625,
+        "y": -0.1541711390018463,
+        "shape": "Linear"
+      },
+      {
+        "rank": "A",
+        "progress": 0.6,
+        "y": -0.6837722063064575,
+        "shape": "Linear"
+      },
+      {
+        "rank": "S",
+        "progress": 0.0,
+        "y": -1.0,
+        "shape": "Constant"
+      },
+      {
+        "rank": "SSS",
+        "progress": 0.0,
+        "y": -1.0,
+        "shape": "Linear"
+      }
+    ],
+    "peak": [
+      {
+        "rank": "NONE",
+        "progress": 0.0,
+        "y": -1.0,
+        "shape": "Constant"
+      },
+      {
+        "rank": "B",
+        "progress": 0.75573,
+        "y": -1.0,
+        "shape": "Linear"
+      },
+      {
+        "rank": "A",
+        "progress": 0.0,
+        "y": 0.0,
+        "shape": "Linear"
+      },
+      {
+        "rank": "A",
+        "progress": 0.19326,
+        "y": -0.12219105660915375,
+        "shape": "Linear"
+      },
+      {
+        "rank": "A",
+        "progress": 0.51538,
+        "y": -0.9930070042610168,
+        "shape": "Linear"
+      },
+      {
+        "rank": "SSS",
+        "progress": 0.0,
+        "y": -1.0,
+        "shape": "Linear"
+      }
+    ],
+    "rise": [
+      {
+        "rank": "NONE",
+        "progress": 0.0,
+        "y": -1.0,
+        "shape": "Constant"
+      },
+      {
+        "rank": "A",
+        "progress": 0.22885,
+        "y": -1.0,
+        "shape": "Linear"
+      },
+      {
+        "rank": "A",
+        "progress": 0.6,
+        "y": 0.0,
+        "shape": "Constant"
+      },
+      {
+        "rank": "S",
+        "progress": 0.0,
+        "y": 0.0,
+        "shape": "Constant"
+      },
+      {
+        "rank": "SSS",
+        "progress": 0.0,
+        "y": 0.0,
+        "shape": "Linear"
+      }
+    ],
+    "riser": [
+      {
+        "rank": "NONE",
+        "progress": 0.0,
+        "y": -1.0,
+        "shape": "Constant"
+      },
+      {
+        "rank": "B",
+        "progress": 0.48846,
+        "y": -1.0,
+        "shape": "Linear"
+      },
+      {
+        "rank": "A",
+        "progress": 0.10571,
+        "y": -0.490877240896225,
+        "shape": "Linear"
+      },
+      {
+        "rank": "A",
+        "progress": 0.50962,
+        "y": -0.12011279910802841,
+        "shape": "Linear"
+      },
+      {
+        "rank": "A",
+        "progress": 0.8,
+        "y": 0.0,
+        "shape": "Constant"
+      },
+      {
+        "rank": "S",
+        "progress": 0.0,
+        "y": 0.0,
+        "shape": "Constant"
+      },
+      {
+        "rank": "SSS",
+        "progress": 0.0,
+        "y": 0.0,
+        "shape": "Linear"
+      }
+    ]
+  },
+  "playlists": {
+    "707843551": [
+      {
+        "path": "root",
+        "item": "993184344",
+        "segment": "",
+        "mode": "Continuous sequence",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": true,
+        "avoid_repeat": true
+      },
+      {
+        "path": "/1",
+        "item": "597275020",
+        "segment": "646968066",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/2",
+        "item": "103006180",
+        "segment": "1028003858",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/3",
+        "item": "448869871",
+        "segment": "",
+        "mode": "Continuous sequence",
+        "loops": 0,
+        "weight": 50000,
+        "weighted": true,
+        "avoid_repeat": true
+      },
+      {
+        "path": "/3/1",
+        "item": "44097751",
+        "segment": "",
+        "mode": "Step random",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": true,
+        "avoid_repeat": true
+      },
+      {
+        "path": "/3/1/1",
+        "item": "464621656",
+        "segment": "974125538",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/3/1/2",
+        "item": "1040138498",
+        "segment": "67799425",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/3/2",
+        "item": "52511773",
+        "segment": "",
+        "mode": "Step random",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": true,
+        "avoid_repeat": true
+      },
+      {
+        "path": "/3/2/1",
+        "item": "627279331",
+        "segment": "199864653",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/3/2/2",
+        "item": "1000885561",
+        "segment": "827262566",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/3/3",
+        "item": "721445820",
+        "segment": "935713861",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/3/4",
+        "item": "345195510",
+        "segment": "1051787937",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      }
+    ],
+    "292765665": [
+      {
+        "path": "root",
+        "item": "932050629",
+        "segment": "",
+        "mode": "Continuous sequence",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": true,
+        "avoid_repeat": true
+      },
+      {
+        "path": "/1",
+        "item": "736978382",
+        "segment": "",
+        "mode": "Step random",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": true,
+        "avoid_repeat": true
+      },
+      {
+        "path": "/1/1",
+        "item": "1003327107",
+        "segment": "800398938",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/1/2",
+        "item": "100004386",
+        "segment": "981001722",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/1/3",
+        "item": "762233602",
+        "segment": "198971560",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/2",
+        "item": "936834175",
+        "segment": "",
+        "mode": "Continuous sequence",
+        "loops": 0,
+        "weight": 50000,
+        "weighted": true,
+        "avoid_repeat": true
+      },
+      {
+        "path": "/2/1",
+        "item": "305533935",
+        "segment": "410152636",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/2/2",
+        "item": "921644687",
+        "segment": "371999340",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/2/3",
+        "item": "912637747",
+        "segment": "540782214",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/2/4",
+        "item": "63087015",
+        "segment": "396055855",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/2/5",
+        "item": "919141256",
+        "segment": "302403098",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/2/6",
+        "item": "657102217",
+        "segment": "521241192",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      }
+    ],
+    "649489157": [
+      {
+        "path": "root",
+        "item": "762631170",
+        "segment": "",
+        "mode": "Continuous sequence",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": true,
+        "avoid_repeat": true
+      },
+      {
+        "path": "/1",
+        "item": "702302908",
+        "segment": "524576957",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/2",
+        "item": "994256558",
+        "segment": "986015211",
+        "mode": "None (leaf segment)",
+        "loops": 0,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      }
+    ],
+    "941011465": [
+      {
+        "path": "root",
+        "item": "927401905",
+        "segment": "",
+        "mode": "Continuous sequence",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": true,
+        "avoid_repeat": true
+      },
+      {
+        "path": "/1",
+        "item": "361571276",
+        "segment": "631057451",
+        "mode": "None (leaf segment)",
+        "loops": 1,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      },
+      {
+        "path": "/2",
+        "item": "257578661",
+        "segment": "957626680",
+        "mode": "None (leaf segment)",
+        "loops": 0,
+        "weight": 50000,
+        "weighted": false,
+        "avoid_repeat": false
+      }
+    ]
+  },
+  "segments": {
+    "67799425": {
+      "entry": 0,
+      "exit": 990968,
+      "duration": 1114839,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "302001381",
+          "family": "rise",
+          "db": -5.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/499643347",
+              "sub": 0,
+              "start": 0,
+              "stop": 990968,
+              "skip": 0
+            }
+          ]
+        },
+        {
+          "id": "654263723",
+          "family": "fall",
+          "db": -1.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/574820045",
+              "sub": 0,
+              "start": 0,
+              "stop": 1114839,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 1011915,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 1114839,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "660281240",
+          "family": "peak",
+          "db": -15.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/435963506",
+              "sub": 0,
+              "start": 0,
+              "stop": 990968,
+              "skip": 0
+            }
+          ]
+        }
+      ]
+    },
+    "198971560": {
+      "entry": 0,
+      "exit": 123871,
+      "duration": 247743,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "720592558",
+          "family": "main",
+          "db": -3.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/447025420",
+              "sub": 0,
+              "start": 0,
+              "stop": 247743,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 167292,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 247743,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "199864653": {
+      "entry": 0,
+      "exit": 990968,
+      "duration": 1114839,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "430908431",
+          "family": "peak",
+          "db": -16.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/435963506",
+              "sub": 0,
+              "start": 0,
+              "stop": 990968,
+              "skip": 0
+            }
+          ]
+        },
+        {
+          "id": "632627574",
+          "family": "fall",
+          "db": -0.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/717616570",
+              "sub": 0,
+              "start": 0,
+              "stop": 1114839,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 1007798,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 1114839,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "754258996",
+          "family": "rise",
+          "db": -6.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/499643347",
+              "sub": 0,
+              "start": 0,
+              "stop": 990968,
+              "skip": 0
+            }
+          ]
+        }
+      ]
+    },
+    "302403098": {
+      "entry": 61935,
+      "exit": 557419,
+      "duration": 681291,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "967430568",
+          "family": "main",
+          "db": -5.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/367715848",
+              "sub": 0,
+              "start": 0,
+              "stop": 681291,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 599835,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 681291,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cues": [
+        557419
+      ]
+    },
+    "371999340": {
+      "entry": 0,
+      "exit": 495484,
+      "duration": 619355,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "1003487654",
+          "family": "main",
+          "db": -5.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/789501489",
+              "sub": 0,
+              "start": 0,
+              "stop": 619355,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 516780,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 619355,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cues": [
+        0,
+        495484
+      ]
+    },
+    "396055855": {
+      "entry": 61935,
+      "exit": 1052903,
+      "duration": 1176774,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "136203570",
+          "family": "main",
+          "db": -3.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/600952768",
+              "sub": 0,
+              "start": 0,
+              "stop": 1176774,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 1072188,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 1176774,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cues": [
+        1052903
+      ]
+    },
+    "410152636": {
+      "entry": 0,
+      "exit": 990968,
+      "duration": 1114839,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "426338662",
+          "family": "main",
+          "db": -3.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/828958830",
+              "sub": 0,
+              "start": 0,
+              "stop": 1114839,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 1028291,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 1114839,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cues": [
+        990968
+      ]
+    },
+    "521241192": {
+      "entry": 0,
+      "exit": 123871,
+      "duration": 185807,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "916970720",
+          "family": "main",
+          "db": -3.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/798455716",
+              "sub": 0,
+              "start": 0,
+              "stop": 185807,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 145079,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 185807,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cues": [
+        123871
+      ]
+    },
+    "524576957": {
+      "entry": 0,
+      "exit": 1734194,
+      "duration": 1734194,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "1064667936",
+          "family": "main",
+          "db": -4.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/439212077",
+              "sub": 0,
+              "start": 0,
+              "stop": 1734194,
+              "skip": 2105806
+            }
+          ]
+        }
+      ]
+    },
+    "540782214": {
+      "entry": 0,
+      "exit": 990968,
+      "duration": 1114839,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "603415868",
+          "family": "main",
+          "db": -3.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/944632120",
+              "sub": 0,
+              "start": 0,
+              "stop": 1114839,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 1026594,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 1114839,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cues": [
+        0,
+        495484,
+        990968
+      ]
+    },
+    "631057451": {
+      "entry": 0,
+      "exit": 309677,
+      "duration": 309677,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "654630535",
+          "family": "riser",
+          "db": -18.0,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/119603903",
+              "sub": 0,
+              "start": 0,
+              "stop": 309677,
+              "skip": 0
+            }
+          ]
+        }
+      ]
+    },
+    "646968066": {
+      "entry": 0,
+      "exit": 495484,
+      "duration": 619355,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "479504344",
+          "family": "rise",
+          "db": -5.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/499643347",
+              "sub": 0,
+              "start": 0,
+              "stop": 495484,
+              "skip": 0
+            }
+          ]
+        },
+        {
+          "id": "536721276",
+          "family": "peak",
+          "db": -15.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/435963506",
+              "sub": 0,
+              "start": 0,
+              "stop": 495484,
+              "skip": 0
+            }
+          ]
+        },
+        {
+          "id": "622971737",
+          "family": "fall",
+          "db": -1.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/663456619",
+              "sub": 0,
+              "start": 0,
+              "stop": 619355,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 511078,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 619355,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "756005786": {
+      "entry": 0,
+      "exit": 123871,
+      "duration": 247742,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "430158503",
+          "family": "main",
+          "db": 0.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/29504986",
+              "sub": 0,
+              "start": 0,
+              "stop": 247742,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 129381,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 247742,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "800398938": {
+      "entry": 0,
+      "exit": 123871,
+      "duration": 247742,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "596929280",
+          "family": "main",
+          "db": -3.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/548176211",
+              "sub": 0,
+              "start": 0,
+              "stop": 247742,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 159498,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 247742,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "818808162": {
+      "entry": 0,
+      "exit": 495484,
+      "duration": 619355,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "807569436",
+          "family": "main",
+          "db": -3.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/201010288",
+              "sub": 0,
+              "start": 0,
+              "stop": 619355,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 522377,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 619355,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "827262566": {
+      "entry": 0,
+      "exit": 990968,
+      "duration": 1114839,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "298018473",
+          "family": "rise",
+          "db": -5.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/499643347",
+              "sub": 0,
+              "start": 0,
+              "stop": 990968,
+              "skip": 0
+            }
+          ]
+        },
+        {
+          "id": "563569632",
+          "family": "peak",
+          "db": -15.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/435963506",
+              "sub": 0,
+              "start": 0,
+              "stop": 990968,
+              "skip": 0
+            }
+          ]
+        },
+        {
+          "id": "763260419",
+          "family": "fall",
+          "db": -1.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/55154331",
+              "sub": 0,
+              "start": 0,
+              "stop": 1114839,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 998954,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 1114839,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "880244120": {
+      "entry": 0,
+      "exit": 557419,
+      "duration": 681291,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "32920677",
+          "family": "main",
+          "db": -1.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/104945086",
+              "sub": 0,
+              "start": 0,
+              "stop": 681291,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 579452,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 681291,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "935713861": {
+      "entry": 61935,
+      "exit": 1052903,
+      "duration": 1176775,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "368125896",
+          "family": "fall",
+          "db": -1.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/622879993",
+              "sub": 0,
+              "start": 0,
+              "stop": 1176775,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 1070649,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 1176775,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "858820666",
+          "family": "peak",
+          "db": -15.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/435963506",
+              "sub": 0,
+              "start": 61935,
+              "stop": 1114838,
+              "skip": 0
+            }
+          ]
+        },
+        {
+          "id": "995176119",
+          "family": "rise",
+          "db": -5.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/499643347",
+              "sub": 0,
+              "start": 61935,
+              "stop": 1114838,
+              "skip": 0
+            }
+          ]
+        }
+      ]
+    },
+    "957626680": {
+      "entry": 0,
+      "exit": 929032,
+      "duration": 929032,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "187492514",
+          "family": "riser",
+          "db": -18.0,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/119603903",
+              "sub": 0,
+              "start": 0,
+              "stop": 929033,
+              "skip": 309677
+            }
+          ]
+        }
+      ]
+    },
+    "974125538": {
+      "entry": 0,
+      "exit": 990968,
+      "duration": 1114839,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "365817",
+          "family": "fall",
+          "db": -1.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/1019753653",
+              "sub": 0,
+              "start": 0,
+              "stop": 1114839,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 1010542,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 1114839,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "927217080",
+          "family": "rise",
+          "db": -5.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/499643347",
+              "sub": 0,
+              "start": 0,
+              "stop": 990968,
+              "skip": 0
+            }
+          ]
+        },
+        {
+          "id": "965481495",
+          "family": "peak",
+          "db": -15.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/435963506",
+              "sub": 0,
+              "start": 0,
+              "stop": 990968,
+              "skip": 0
+            }
+          ]
+        }
+      ]
+    },
+    "981001722": {
+      "entry": 0,
+      "exit": 61935,
+      "duration": 123871,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "972550812",
+          "family": "main",
+          "db": -3.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/402891490",
+              "sub": 0,
+              "start": 0,
+              "stop": 123871,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 78617,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 123871,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "986015211": {
+      "entry": 0,
+      "exit": 1548387,
+      "duration": 1548387,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "1021804560",
+          "family": "main",
+          "db": -4.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/439212077",
+              "sub": 0,
+              "start": 0,
+              "stop": 1548388,
+              "skip": 2105806
+            }
+          ]
+        }
+      ]
+    },
+    "1028003858": {
+      "entry": 0,
+      "exit": 123871,
+      "duration": 247742,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "284523272",
+          "family": "peak",
+          "db": -15.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/435963506",
+              "sub": 0,
+              "start": 0,
+              "stop": 123871,
+              "skip": 0
+            }
+          ]
+        },
+        {
+          "id": "398449160",
+          "family": "rise",
+          "db": -5.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/499643347",
+              "sub": 0,
+              "start": 0,
+              "stop": 123871,
+              "skip": 0
+            }
+          ]
+        },
+        {
+          "id": "411693882",
+          "family": "fall",
+          "db": -1.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/391386919",
+              "sub": 0,
+              "start": 0,
+              "stop": 247742,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 148935,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 247742,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "1051787937": {
+      "entry": 0,
+      "exit": 495484,
+      "duration": 619355,
+      "bpm": 186.0,
+      "bar": 4,
+      "tracks": [
+        {
+          "id": "394540221",
+          "family": "rise",
+          "db": -5.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/499643347",
+              "sub": 0,
+              "start": 0,
+              "stop": 495484,
+              "skip": 0
+            }
+          ]
+        },
+        {
+          "id": "416386971",
+          "family": "peak",
+          "db": -15.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/435963506",
+              "sub": 0,
+              "start": 0,
+              "stop": 495484,
+              "skip": 0
+            }
+          ]
+        },
+        {
+          "id": "508681458",
+          "family": "fall",
+          "db": -1.5,
+          "random": false,
+          "clips": [
+            {
+              "source": "true_power_dmc5_sfx:crimson_cloud/984682373",
+              "sub": 0,
+              "start": 0,
+              "stop": 619355,
+              "skip": 0,
+              "envelopes": [
+                {
+                  "mode": "Fade out",
+                  "points": [
+                    {
+                      "frame": 0,
+                      "value": 1.0,
+                      "shape": "Constant"
+                    },
+                    {
+                      "frame": 531526,
+                      "value": 1.0,
+                      "shape": "Reciprocal sine"
+                    },
+                    {
+                      "frame": 619355,
+                      "value": 0.0,
+                      "shape": "Constant"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

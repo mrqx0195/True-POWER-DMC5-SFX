@@ -8,11 +8,20 @@
     "AccessorComboStateBuilder",
     "MixinAttackManager",
     "MixinComboStateRegistry",
+    "MixinEntityAbstractSummonedSword",
+    "MixinEntityBlisteringSwords",
     "MixinEntityJudgementCut",
+    "MixinEntityStormSwords",
     "MixinJudgementCut",
+    "MixinJustSlashArtManager",
     "MixinMixinJudgementCut",
+    "MixinMrqxSummonedSwordArts",
+    "MixinSummonedSwordArts",
     "MixinTruePowerAttackManager"
   ],
   "client": [
+    "client.AccessorSoundEngine",
+    "client.AccessorSoundManager",
+    "client.MixinChannel"
   ]
 }

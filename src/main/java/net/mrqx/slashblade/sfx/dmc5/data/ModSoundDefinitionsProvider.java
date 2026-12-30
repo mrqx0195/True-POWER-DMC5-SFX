@@ -184,7 +184,7 @@ public class ModSoundDefinitionsProvider extends SoundDefinitionsProvider {
             .with(sound("summoned_sword_shoot2")));
     }
     
-    protected static SoundDefinition.Sound sound(final String name) {
+    protected static SoundDefinition.Sound sound(String name) {
         return sound(TruePowerDmc5Sfx.prefix(name));
     }
 }

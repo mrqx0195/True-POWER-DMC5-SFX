@@ -3,8 +3,10 @@ package net.mrqx.slashblade.sfx.dmc5.event;
 import com.google.common.collect.ImmutableRangeMap;
 import com.google.common.collect.Range;
 import com.google.common.collect.RangeMap;
+import mods.flammpfeil.slashblade.capability.slashblade.BladeStateAccess;
 import mods.flammpfeil.slashblade.capability.slashblade.ISlashBladeState;
 import mods.flammpfeil.slashblade.event.SlashBladeEvent;
+import mods.flammpfeil.slashblade.item.SwordType;
 import mods.flammpfeil.slashblade.registry.ComboStateRegistry;
 import mods.flammpfeil.slashblade.registry.combo.ComboState;
 import mods.flammpfeil.slashblade.slasharts.SlashArts;
@@ -16,8 +18,8 @@ import net.mrqx.slashblade.sfx.dmc5.TruePowerDmc5Sfx;
 import net.mrqx.slashblade.sfx.dmc5.registy.Dmc5Sounds;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
-import org.jetbrains.annotations.Nullable;
 
+import javax.annotation.Nullable;
 import java.util.Map;
 import java.util.Objects;
 
@@ -27,7 +29,11 @@ public final class TickHandler {
     
     @SubscribeEvent
     public static void onTick(SlashBladeEvent.UpdateEvent event) {
-        if (event.getEntity() instanceof LivingEntity livingEntity && !livingEntity.level().isClientSide && livingEntity.isUsingItem()) {
+        if ((event.getEntity() instanceof LivingEntity livingEntity)
+            && !livingEntity.level().isClientSide
+            && livingEntity.isUsingItem()
+            && BladeStateAccess.of(livingEntity.getMainHandItem()).isPresent()
+        ) {
             CompoundTag persistentData = livingEntity.getPersistentData();
             ItemStack blade = event.getBlade();
             ISlashBladeState state = event.getSlashBladeState();
@@ -39,8 +45,6 @@ public final class TickHandler {
                     livingEntity.level().playSound(null, livingEntity.getX(), livingEntity.getY(), livingEntity.getZ(),
                         Dmc5Sounds.SA_CHARGED.get(), livingEntity.getSoundSource(), 1, 1);
                 }
-            } else {
-                persistentData.putBoolean(CHARGED_SOUND_FLAG_KEY, false);
             }
         }
     }
@@ -50,11 +54,7 @@ public final class TickHandler {
      */
     @Nullable
     public static SlashArts.ArtsType doFakeChargeAction(ISlashBladeState state, LivingEntity user, int elapsed) {
-        if (elapsed <= 2) {
-            return SlashArts.ArtsType.Fail;
-        }
-        
-        if (state.isBroken() || state.isSealed()) {
+        if ((elapsed <= 2) || !SwordType.from(user.getMainHandItem()).contains(SwordType.ENCHANTED) || state.isBroken() || state.isSealed()) {
             return SlashArts.ArtsType.Fail;
         }
         
@@ -86,6 +86,24 @@ public final class TickHandler {
             
             if (result != SlashArts.ArtsType.Fail) {
                 type = result;
+            }
+        }
+        
+        if (type != null) {
+            SlashArts slashArts = state.getSlashArts();
+            ResourceLocation csloc = switch (type) {
+                case Jackpot -> slashArts.getComboStateJust(user);
+                case Success -> slashArts.getComboState(user);
+                case Super -> slashArts.getComboStateSuper().apply(user);
+                default -> ComboStateRegistry.NONE.getId();
+            };
+            ComboState cs = ComboStateRegistry.REGISTRY.get(csloc);
+            if (!ComboStateRegistry.NONE.getId().equals(csloc)) {
+                if (!currentloc.getValue().equals(csloc) && (cs != null)) {
+                    if (current.getPriority() > cs.getPriority()) {
+                        return SlashArts.ArtsType.Success;
+                    }
+                }
             }
         }
         

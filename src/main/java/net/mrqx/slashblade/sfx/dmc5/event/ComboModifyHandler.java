@@ -32,13 +32,11 @@ public final class ComboModifyHandler {
         int adjustElapsed = (int) elapsed - 1;
         BladeStateAccess.of(livingEntity.getMainHandItem()).ifPresent(state -> {
             ResourceLocation comboId = state.getComboSeq();
-            if (comboId == null) {
-                return;
-            }
             List<ComboSoundEntry.TickSound> sounds = ComboSoundManager.INSTANCE.getSounds(comboId);
-            if (state.getLastProcessedComboTick() == -1L || state.getLastProcessedComboTick() == (long) adjustElapsed) {
+            int lastProcessedTick = livingEntity.getPersistentData().getInt(ComboState.LAST_PROCESSED_TICK_KEY);
+            if ((lastProcessedTick == -1L) || (lastProcessedTick == (long) adjustElapsed)) {
                 for (ComboSoundEntry.TickSound tickSound : sounds) {
-                    if (tickSound.tick() == adjustElapsed && !(tickSound.tick() == -1)) {
+                    if ((tickSound.tick() == adjustElapsed) && !(tickSound.tick() == -1)) {
                         SoundEvent event = BuiltInRegistries.SOUND_EVENT.get(tickSound.sound());
                         if (event != null) {
                             livingEntity.level().playSound(null, livingEntity.getX(), livingEntity.getY(), livingEntity.getZ(),
@@ -57,9 +55,6 @@ public final class ComboModifyHandler {
         }
         BladeStateAccess.of(livingEntity.getMainHandItem()).ifPresent(state -> {
             ResourceLocation comboId = state.getComboSeq();
-            if (comboId == null) {
-                return;
-            }
             List<ComboSoundEntry.TickSound> sounds = ComboSoundManager.INSTANCE.getSounds(comboId);
             for (ComboSoundEntry.TickSound tickSound : sounds) {
                 if (tickSound.tick() == -1) {

@@ -17,6 +17,7 @@ import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
 public abstract class AbstractComboSoundProvider implements DataProvider {
+    public static final CompletableFuture<?>[] EMPTY_COMPLETABLE_FUTURES = new CompletableFuture[0];
     private final PackOutput output;
     private final String modid;
     
@@ -28,17 +29,17 @@ public abstract class AbstractComboSoundProvider implements DataProvider {
     @Override
     public CompletableFuture<?> run(CachedOutput cache) {
         List<ComboSoundEntry> entries = this.buildEntries();
-        Path root = output.getOutputFolder();
+        Path root = this.output.getOutputFolder();
         List<CompletableFuture<?>> futures = new ArrayList<>();
         for (ComboSoundEntry entry : entries) {
             Path path = root.resolve("data")
-                .resolve(modid)
+                .resolve(this.modid)
                 .resolve("combo_sounds")
                 .resolve(entry.comboId().getNamespace())
                 .resolve(entry.comboId().getPath() + ".json");
             futures.add(DataProvider.saveStable(cache, toJson(entry), path));
         }
-        return CompletableFuture.allOf(futures.toArray(new CompletableFuture[0]));
+        return CompletableFuture.allOf(futures.toArray(EMPTY_COMPLETABLE_FUTURES));
     }
     
     private static JsonElement toJson(ComboSoundEntry entry) {

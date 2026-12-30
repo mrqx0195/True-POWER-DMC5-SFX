@@ -1,0 +1,1 @@
+package net.mrqx.slashblade.sfx.dmc5.mixin.client;

@@ -42,6 +42,6 @@ public class ComboSoundManager extends SimpleJsonResourceReloadListener {
     }
     
     public List<ComboSoundEntry.TickSound> getSounds(ResourceLocation comboId) {
-        return soundMap.getOrDefault(comboId, List.of());
+        return this.soundMap.getOrDefault(comboId, List.of());
     }
 }
